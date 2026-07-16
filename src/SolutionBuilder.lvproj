@@ -54,6 +54,7 @@
 			</Item>
 			<Item Name="RunAllTests.vi" Type="VI" URL="../_tests/RunAllTests.vi"/>
 			<Item Name="Test Linker Hashmap.vi" Type="VI" URL="../Utility/Test Linker Hashmap.vi"/>
+			<Item Name="Test Parsing Virtual Folders in  LVproj XML.vi" Type="VI" URL="../SolutionBuilder/Test Parsing Virtual Folders in  LVproj XML.vi"/>
 		</Item>
 		<Item Name="CLI" Type="Folder">
 			<Item Name="Dependencies" Type="Folder">

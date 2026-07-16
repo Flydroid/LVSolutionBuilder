@@ -21,6 +21,7 @@
 	<Item Name="Private" Type="Folder">
 		<Property Name="NI.LibItem.Scope" Type="Int">2</Property>
 		<Property Name="NI.SortType" Type="Int">0</Property>
+		<Item Name="Dependant Info--cluster.ctl" Type="VI" URL="../Dependant Info--cluster.ctl"/>
 		<Item Name="Events.ctl" Type="VI" URL="../Events.ctl"/>
 	</Item>
 	<Item Name="Utility" Type="Folder">
