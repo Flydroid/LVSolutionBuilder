@@ -63,6 +63,7 @@
 			</Item>
 			<Item Name="BuildSolution.lvclass" Type="LVClass" URL="../CLI/BuildSolution.lvclass"/>
 		</Item>
+		<Item Name="Build Types--enum.ctl" Type="VI" URL="../SolutionBuilder/ProjectItem/Build Types--enum.ctl"/>
 		<Item Name="SolutionBuilder.lvlib" Type="Library" URL="../SolutionBuilder/SolutionBuilder.lvlib"/>
 		<Item Name="SolutionBuilder.vi" Type="VI" URL="../SolutionBuilder.vi"/>
 		<Item Name="Dependencies" Type="Dependencies"/>
