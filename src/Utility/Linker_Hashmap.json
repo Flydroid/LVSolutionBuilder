@@ -1,0 +1,16 @@
+[
+  [
+    "one",
+    [
+      {"path":"test1","delimited name":"abc"},
+      {"path":"test2","delimited name":"abc"}
+    ]
+  ],
+  [
+    "two",
+    [
+      {"path":"test1","delimited name":"abc"},
+      {"path":"test2","delimited name":"abc"}
+    ]
+  ]
+]
